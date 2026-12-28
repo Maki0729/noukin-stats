@@ -1,7 +1,7 @@
 import json, os, sys, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timezone
 
-HANDLES = ["kyouno_noukin"]  # チャンネルを増やすときはここに足す
+HANDLES = ["kyouno_noukin", "mofurica"]  # チャンネルを増やすときはここに足す
 KEY = os.environ.get("YT_API_KEY", "")
 API = "https://www.googleapis.com/youtube/v3/"
 
